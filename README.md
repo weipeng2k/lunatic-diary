@@ -24,3 +24,4 @@
 * [狂人日记-《金字塔原理》指导文章的写作](book/pyramid-concept.md)
 * [狂人日记-用《非对称风险》去思考矛盾](book/skin-in-the-game.md)
 * [狂人日记-藏巧于拙方能让《我看见的世界》](book/the-world-i-see.md)
+* [狂人日记-如何做研究：从信息输入到结构化输出](book/how-to-do-research.md)
